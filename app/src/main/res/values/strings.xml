@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">المساحات الفارغة</string>
+
+    <!-- Widget Names & Descriptions -->
+    <string name="widget_text_launcher_name">قائمة التطبيقات النصية</string>
+    <string name="widget_text_launcher_desc">قائمة نصية بسيطة بدون أيقونات لفتح تطبيقاتك الأساسية</string>
+    <string name="widget_blank_spacer_name">مساحة فارغة شفافة</string>
+    <string name="widget_blank_spacer_desc">ويدجت فارغة تماماً لترك صفحات فارغة وإبعاد التطبيقات المشتتة</string>
+    <string name="widget_clock_name">الساعة والتاريخ والبطارية</string>
+    <string name="widget_clock_desc">عرض نصي هادئ للوقت والتاريخ ونسبة البطارية</string>
+    <string name="widget_screen_time_name">وقت الاستخدام اليومي</string>
+    <string name="widget_screen_time_desc">يعرض إجمالي وقت استخدامك للهاتف اليوم</string>
+    <string name="widget_intention_name">عبارة أو نية اليوم</string>
+    <string name="widget_intention_desc">نص تذكيري بسيط يظهر في شاشتك الرئيسية</string>
+
+    <!-- Widget Placeholder Strings -->
+    <string name="widget_tap_to_configure">اضغط لإضافة تطبيقاتك</string>
+    <string name="widget_grant_usage_access">اضغط لتفعيل وقت الشاشة</string>
+    <string name="widget_screen_time_label">وقت الشاشة اليوم</string>
+    <string name="widget_default_intention">ركّز على ما يهم اليوم</string>
+
+    <!-- Navigation -->
+    <string name="nav_widgets">الويدجتس</string>
+    <string name="nav_theme">الثيم</string>
+    <string name="nav_wallpapers">الخلفيات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">تخطي</string>
+    <string name="onboarding_next">التالي</string>
+    <string name="onboarding_start">ابدأ الآن</string>
+    <string name="onboarding_title_1">هاتف أهدأ، تركيز أعمق</string>
+    <string name="onboarding_desc_1">استبدل فوضى الأيقونات الملونة بقائمة نصية هادئة لتطبيقاتك الأساسية فقط عبر ويدجتس خفيفة وأنيقة.</string>
+    <string name="onboarding_title_2">خدعة الصفحات الفارغة</string>
+    <string name="onboarding_desc_2">أضف «الويدجت الفارغة الشفافة» في الصفحات الوسطى لمنع اللانشر من حذفها، وادفع التطبيقات المشتتة بعيداً لعدة صفحات.</string>
+    <string name="onboarding_title_3">راقب وقتك بوعي</string>
+    <string name="onboarding_desc_3">فعّل صلاحية إحصائيات الاستخدام (اختيارياً) لعرض وقت استخدامك اليومي مباشرة على الشاشة الرئيسية.</string>
+    <string name="onboarding_grant_permission">تفعيل صلاحية وقت الشاشة</string>
+    <string name="onboarding_permission_granted">تم تفعيل الصلاحية بنجاح ✓</string>
+
+    <!-- Widgets Hub -->
+    <string name="home_subtitle">أضف ويدجتس بسيطة لشاشتك الرئيسية</string>
+    <string name="add_to_home">أضف للشاشة</string>
+    <string name="active_widgets_title">الويدجتس النشطة على شاشتك</string>
+    <string name="no_active_widgets">لم تقم بإضافة أي ويدجت بعد — اضغط «أضف للشاشة» على أي ويدجت بالأعلى.</string>
+    <string name="edit_widget">تعديل</string>
+    <string name="pin_not_supported">اللانشر الحالي لا يدعم الإضافة المباشرة؛ أضف الويدجت بالضغط المطوّل على الشاشة الرئيسية.</string>
+    <string name="pin_requested">أكّد إضافة الويدجت على شاشتك الرئيسية</string>
+
+    <!-- Theme & Customization -->
+    <string name="theme_title">الثيم العام والخطوط</string>
+    <string name="theme_subtitle">خصص الخطوط والألوان والشفافية وطبّقها على كل الويدجتس</string>
+    <string name="presets_title">قوالب جاهزة</string>
+    <string name="font_title">نوع الخط</string>
+    <string name="text_color_title">لون النص</string>
+    <string name="bg_color_title">لون الخلفية</string>
+    <string name="bg_opacity_title">شفافية الخلفية</string>
+    <string name="text_size_title">حجم الخط</string>
+    <string name="alignment_title">المحاذاة</string>
+    <string name="align_start">بداية</string>
+    <string name="align_center">وسط</string>
+    <string name="align_end">نهاية</string>
+    <string name="corners_title">انحناء الزوايا</string>
+    <string name="corner_sharp">حاد</string>
+    <string name="corner_rounded">متوسط</string>
+    <string name="corner_soft">ناعم</string>
+    <string name="apply_to_all">تطبيق على جميع الويدجتس</string>
+    <string name="applied_to_all">تم تطبيق الثيم على جميع الويدجتس ✓</string>
+    <string name="custom_hex_hint">لون مخصص (مثل #EAB308)</string>
+    <string name="apply">تطبيق</string>
+
+    <!-- Editor -->
+    <string name="editor_title">تخصيص الويدجت</string>
+    <string name="save">حفظ</string>
+    <string name="use_global_style">استخدام الثيم العام</string>
+    <string name="selected_apps">التطبيقات المختارة</string>
+    <string name="add_apps">إضافة تطبيقات</string>
+    <string name="search_apps">ابحث عن تطبيق…</string>
+    <string name="rename_app">تعديل اسم التطبيق</string>
+    <string name="app_display_name">الاسم الظاهر في الويدجت</string>
+    <string name="cancel">إلغاء</string>
+    <string name="drag_hint">اسحب للترتيب أو اضغط القلم لإعادة التسمية</string>
+    <string name="intention_label">عبارة أو نية اليوم</string>
+    <string name="suggested_intentions">اقتراحات سريعة</string>
+    <string name="show_date">إظهار التاريخ</string>
+    <string name="show_battery">إظهار البطارية</string>
+    <string name="use_24h">صيغة 24 ساعة</string>
+    <string name="live_preview">معاينة حية</string>
+
+    <!-- Wallpapers -->
+    <string name="wallpapers_title">خلفيات بسيطة</string>
+    <string name="wallpapers_subtitle">ألوان سادة هادئة تندمج بسلاسة مع الويدجتس الشفافة</string>
+    <string name="set_wallpaper_dialog_title">تعيين الخلفية</string>
+    <string name="wallpaper_home">الشاشة الرئيسية</string>
+    <string name="wallpaper_lock">شاشة القفل</string>
+    <string name="wallpaper_both">الشاشتين معاً</string>
+    <string name="wallpaper_set_success">تم تعيين الخلفية بنجاح ✓</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="language_title">لغة التطبيق</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_english">English</string>
+    <string name="usage_permission_title">صلاحية وقت الشاشة</string>
+    <string name="usage_permission_granted">مفعّلة</string>
+    <string name="usage_permission_missing">غير مفعّلة — اضغط للتفعيل</string>
+    <string name="replay_onboarding">إعادة عرض دليل الإعداد</string>
+    <string name="refresh_all_widgets">تحديث جميع الويدجتس الآن</string>
+    <string name="widgets_refreshed">تم تحديث جميع الويدجتس ✓</string>
+</resources>

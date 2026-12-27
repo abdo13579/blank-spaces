@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Blank Spaces</string>
+
+    <!-- Widget Names & Descriptions -->
+    <string name="widget_text_launcher_name">Text App List</string>
+    <string name="widget_text_launcher_desc">Minimal text-only list to launch your essential apps</string>
+    <string name="widget_blank_spacer_name">Blank Spacer</string>
+    <string name="widget_blank_spacer_desc">Completely transparent empty widget to keep blank pages and push distractions away</string>
+    <string name="widget_clock_name">Clock, Date &amp; Battery</string>
+    <string name="widget_clock_desc">Calm text-only time, date, and battery percentage</string>
+    <string name="widget_screen_time_name">Daily Screen Time</string>
+    <string name="widget_screen_time_desc">Displays your total phone usage today</string>
+    <string name="widget_intention_name">Daily Intention</string>
+    <string name="widget_intention_desc">A simple reminder or quote on your home screen</string>
+
+    <!-- Widget Placeholder Strings -->
+    <string name="widget_tap_to_configure">Tap to pick apps</string>
+    <string name="widget_grant_usage_access">Tap to enable Screen Time</string>
+    <string name="widget_screen_time_label">Screen Time Today</string>
+    <string name="widget_default_intention">Focus on what matters today</string>
+
+    <!-- Navigation -->
+    <string name="nav_widgets">Widgets</string>
+    <string name="nav_theme">Theme</string>
+    <string name="nav_wallpapers">Wallpapers</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_start">Get Started</string>
+    <string name="onboarding_title_1">A Calmer, Focused Phone</string>
+    <string name="onboarding_desc_1">Replace colorful icon clutter with a quiet text-only list of your essential apps using lightweight widgets.</string>
+    <string name="onboarding_title_2">The Blank Page Trick</string>
+    <string name="onboarding_desc_2">Place the transparent Blank Spacer widget on empty pages so your launcher keeps them, pushing distracting apps pages away.</string>
+    <string name="onboarding_title_3">Mindful Screen Time</string>
+    <string name="onboarding_desc_3">Optionally enable Usage Access to see your daily screen time right on your home screen.</string>
+    <string name="onboarding_grant_permission">Enable Screen Time Access</string>
+    <string name="onboarding_permission_granted">Permission Granted ✓</string>
+
+    <!-- Widgets Hub -->
+    <string name="home_subtitle">Add minimalist widgets to your home screen</string>
+    <string name="add_to_home">Add to Home</string>
+    <string name="active_widgets_title">Active Widgets on Home Screen</string>
+    <string name="no_active_widgets">No active widgets yet — tap "Add to Home" on any widget above.</string>
+    <string name="edit_widget">Edit</string>
+    <string name="pin_not_supported">Your launcher doesn\'t support direct pinning. Long-press your home screen to add widgets.</string>
+    <string name="pin_requested">Confirm adding the widget on your home screen</string>
+
+    <!-- Theme & Customization -->
+    <string name="theme_title">Global Theme &amp; Fonts</string>
+    <string name="theme_subtitle">Customize fonts, colors &amp; opacity and sync across all widgets</string>
+    <string name="presets_title">Curated Presets</string>
+    <string name="font_title">Font Family</string>
+    <string name="text_color_title">Text Color</string>
+    <string name="bg_color_title">Background Color</string>
+    <string name="bg_opacity_title">Background Opacity</string>
+    <string name="text_size_title">Text Size</string>
+    <string name="alignment_title">Alignment</string>
+    <string name="align_start">Start</string>
+    <string name="align_center">Center</string>
+    <string name="align_end">End</string>
+    <string name="corners_title">Corner Style</string>
+    <string name="corner_sharp">Sharp</string>
+    <string name="corner_rounded">Rounded</string>
+    <string name="corner_soft">Soft</string>
+    <string name="apply_to_all">Apply to All Widgets</string>
+    <string name="applied_to_all">Applied theme to all widgets ✓</string>
+    <string name="custom_hex_hint">Custom hex (e.g. #EAB308)</string>
+    <string name="apply">Apply</string>
+
+    <!-- Editor -->
+    <string name="editor_title">Customize Widget</string>
+    <string name="save">Save</string>
+    <string name="use_global_style">Use Global Theme</string>
+    <string name="selected_apps">Selected Apps</string>
+    <string name="add_apps">Add Apps</string>
+    <string name="search_apps">Search apps…</string>
+    <string name="rename_app">Rename App</string>
+    <string name="app_display_name">Display name in widget</string>
+    <string name="cancel">Cancel</string>
+    <string name="drag_hint">Drag to reorder or tap pencil to rename</string>
+    <string name="intention_label">Daily Intention / Quote</string>
+    <string name="suggested_intentions">Quick Suggestions</string>
+    <string name="show_date">Show Date</string>
+    <string name="show_battery">Show Battery</string>
+    <string name="use_24h">24-hour format</string>
+    <string name="live_preview">Live Preview</string>
+
+    <!-- Wallpapers -->
+    <string name="wallpapers_title">Minimalist Wallpapers</string>
+    <string name="wallpapers_subtitle">Calm solid colors that blend seamlessly with transparent widgets</string>
+    <string name="set_wallpaper_dialog_title">Set Wallpaper</string>
+    <string name="wallpaper_home">Home Screen</string>
+    <string name="wallpaper_lock">Lock Screen</string>
+    <string name="wallpaper_both">Both Screens</string>
+    <string name="wallpaper_set_success">Wallpaper applied ✓</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="language_title">App Language</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_english">English</string>
+    <string name="usage_permission_title">Screen Time Access</string>
+    <string name="usage_permission_granted">Granted</string>
+    <string name="usage_permission_missing">Not granted — tap to enable</string>
+    <string name="replay_onboarding">Show Setup Guide Again</string>
+    <string name="refresh_all_widgets">Refresh All Widgets Now</string>
+    <string name="widgets_refreshed">All widgets refreshed ✓</string>
+</resources>
